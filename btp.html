@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTP & Construction au Bénin — Logements Abordables | AI Bénin SA</title>
+  <meta name="description" content="AI Bénin SA réalise votre logement de rêve au Bénin avec des plans de financement flexibles (Hofal Eco, Med, Sup) de 20M à 60M FCFA remboursables sur 60 à 120 mois. Demandez votre devis gratuit." />
+  <link rel="canonical" href="https://www.aibenin.bj/btp.html" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    .acces-section { padding:var(--section-py) 0; background:linear-gradient(135deg,#0d2444,#1a3c6e); position:relative; overflow:hidden; }
+    .acces-section::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px); background-size:60px 60px; }
+    .acces-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:48px; position:relative; z-index:1; }
+    .acces-card { background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); border-radius:16px; padding:36px 28px; text-align:center; transition:var(--transition); }
+    .acces-card:hover { background:rgba(255,255,255,0.12); transform:translateY(-4px); border-color:rgba(232,160,32,0.4); }
+    .acces-num { width:56px; height:56px; border-radius:50%; background:var(--accent); color:var(--dark); font-size:22px; font-weight:900; display:flex; align-items:center; justify-content:center; margin:0 auto 20px; }
+    .acces-card h4 { font-size:17px; color:var(--white); margin-bottom:10px; }
+    .acces-card p { font-size:14px; color:rgba(255,255,255,0.65); line-height:1.7; }
+    .formalites-section { padding:var(--section-py) 0; background:var(--white); }
+    .formalites-wrapper { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; margin-top:48px; }
+    .formalite-item { display:flex; gap:18px; align-items:flex-start; padding:20px; border-radius:12px; border:1px solid var(--border); background:var(--white); transition:var(--transition); margin-bottom:16px; }
+    .formalite-item:hover { border-color:var(--accent); box-shadow:var(--shadow-sm); background:rgba(232,160,32,0.03); }
+    .formalite-icon { width:44px; height:44px; min-width:44px; border-radius:10px; background:rgba(26,60,110,0.08); display:flex; align-items:center; justify-content:center; font-size:20px; color:var(--primary); }
+    .formalite-num { font-size:11px; font-weight:800; color:var(--accent); letter-spacing:1px; text-transform:uppercase; margin-bottom:4px; }
+    .formalite-item strong { display:block; font-size:15px; color:var(--dark); margin-bottom:4px; }
+    .formalite-item span { font-size:13px; color:var(--gray); line-height:1.6; }
+    .nb-box { background:rgba(232,160,32,0.08); border:1px solid rgba(232,160,32,0.25); border-left:4px solid var(--accent); border-radius:10px; padding:20px 24px; }
+    .nb-box p { font-size:14px; color:var(--dark); line-height:1.7; }
+    .upload-section-title { font-size:16px; font-weight:700; color:var(--primary); display:flex; align-items:center; gap:10px; margin:28px 0 16px; padding-bottom:10px; border-bottom:2px solid var(--border); }
+    .upload-section-title i { color:var(--accent); }
+    .upload-group { margin-bottom:16px; }
+    .upload-group label { display:block; font-size:13px; font-weight:600; color:var(--dark); margin-bottom:6px; text-transform:uppercase; letter-spacing:0.5px; }
+    .badge-req { background:var(--accent); color:var(--dark); font-size:10px; font-weight:700; padding:2px 7px; border-radius:4px; margin-left:6px; }
+    .badge-opt { background:var(--gray-light); color:var(--gray); font-size:10px; font-weight:700; padding:2px 7px; border-radius:4px; margin-left:6px; }
+    .upload-box { position:relative; border:2px dashed var(--border); border-radius:10px; padding:20px; text-align:center; background:var(--gray-light); cursor:pointer; transition:var(--transition); }
+    .upload-box:hover, .upload-box.dragover { border-color:var(--primary); background:rgba(26,60,110,0.05); }
+    .upload-box input[type="file"] { position:absolute; inset:0; opacity:0; cursor:pointer; width:100%; height:100%; }
+    .upload-box-icon { font-size:26px; color:var(--primary); margin-bottom:8px; }
+    .upload-box p { font-size:13px; color:var(--gray); margin:0; }
+    .upload-box .file-name { font-size:13px; font-weight:600; color:var(--primary); margin-top:6px; display:none; }
+    .upload-box small { font-size:11px; color:var(--text-light); }
+    @media(max-width:768px){.acces-grid{grid-template-columns:1fr}.formalites-wrapper{grid-template-columns:1fr;gap:0}}
+  </style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="BTP Construction">
+  <div class="hero-pattern"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <nav class="breadcrumb"><a href="index.html">Accueil</a><span>›</span><span>BTP & Construction</span></nav>
+      <h1>BTP & Construction</h1>
+      <p>Construisons le logement de vos rêves, même sans budget global. AI Bénin s'occupe de tout, de la conception à la remise des clés.</p>
+      <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap">
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)"><i class="fas fa-home" style="color:var(--accent)"></i> Programme HOFAL</div>
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)"><i class="fas fa-percent" style="color:var(--accent)"></i> 12% / an · 60 à 120 mois</div>
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)"><i class="fas fa-key" style="color:var(--accent)"></i> 11+ Logements livrés</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRÉSENTATION BTP ============ -->
+<section style="padding:var(--section-py) 0;background:var(--white)">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center">
+      <div class="fade-up">
+        <span class="section-tag">Notre approche</span>
+        <h2 class="section-title">Un Toit pour Chacun,<br>Sans Contrainte de Budget</h2>
+        <p style="color:var(--gray);line-height:1.8;margin-bottom:20px">Chez AI Bénin, nous estimons que tout le monde a droit à un toit. Notre mission est de construire le logement de vos rêves, même si vous ne disposez pas du budget global nécessaire. Nous convenons des termes et, à la fin, nous vous remettons les clés de votre appartement.</p>
+        <p style="color:var(--gray);line-height:1.8;margin-bottom:32px">Grâce à notre programme de financement <strong style="color:var(--primary)">HOFAL (Housing For All)</strong>, vous bénéficiez d'un accompagnement complet : étude de votre projet, gestion des formalités administratives, construction et livraison clé en main.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:36px">
+          <div style="background:var(--gray-light);border-radius:10px;padding:20px;text-align:center"><div style="font-size:28px;font-weight:900;color:var(--accent)">60%</div><div style="font-size:13px;color:var(--gray);margin-top:4px">du coût global financé</div></div>
+          <div style="background:var(--gray-light);border-radius:10px;padding:20px;text-align:center"><div style="font-size:28px;font-weight:900;color:var(--accent)">12%</div><div style="font-size:13px;color:var(--gray);margin-top:4px">taux d'intérêt annuel</div></div>
+          <div style="background:var(--gray-light);border-radius:10px;padding:20px;text-align:center"><div style="font-size:28px;font-weight:900;color:var(--accent)">120</div><div style="font-size:13px;color:var(--gray);margin-top:4px">mois max de remboursement</div></div>
+          <div style="background:var(--gray-light);border-radius:10px;padding:20px;text-align:center"><div style="font-size:28px;font-weight:900;color:var(--accent)">11+</div><div style="font-size:13px;color:var(--gray);margin-top:4px">logements livrés</div></div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#devis" class="btn btn-primary"><i class="fas fa-file-invoice"></i> Déposer mon dossier</a>
+          <a href="#calculateur" class="btn btn-outline"><i class="fas fa-calculator"></i> Simuler mon prêt</a>
+        </div>
+      </div>
+      <div class="fade-up">
+        <div style="border-radius:16px;overflow:hidden;height:480px;box-shadow:var(--shadow-lg)">
+          <div class="img-placeholder" style="height:100%"><i class="fas fa-hard-hat" style="font-size:64px"></i><span style="font-size:16px">Chantier AI Bénin</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONDITIONS D'ACCÈS ============ -->
+<section class="acces-section" id="conditions">
+  <div class="container">
+    <div style="text-align:center;position:relative;z-index:1" class="fade-up">
+      <span class="section-tag" style="color:var(--accent)">HOFAL — Housing For All</span>
+      <h2 class="section-title" style="color:var(--white)">Conditions d'Accès au Programme</h2>
+      <p style="color:rgba(255,255,255,0.65);max-width:580px;margin:0 auto;line-height:1.8">La société Alliances-Inter Bénin se propose de vous accompagner pour la construction de votre logement dans les conditions d'adhésion suivantes.</p>
+    </div>
+    <div class="acces-grid">
+      <div class="acces-card fade-up">
+        <div class="acces-num">1</div>
+        <h4>Nationalité Béninoise</h4>
+        <p>Être de nationalité béninoise. Ce programme est conçu pour accompagner les citoyens béninois dans la réalisation de leur projet immobilier.</p>
+      </div>
+      <div class="acces-card fade-up">
+        <div class="acces-num">2</div>
+        <h4>Revenu Permanent et Fiable</h4>
+        <p>Justifier d'un revenu permanent et fiable — salarié, fonctionnaire, entrepreneur, revenu locatif, etc. — permettant d'assurer le remboursement mensuel.</p>
+      </div>
+      <div class="acces-card fade-up">
+        <div class="acces-num">3</div>
+        <h4>Projet Immobilier & Apport de 40%</h4>
+        <p>Avoir un projet immobilier défini et disposer des <strong style="color:var(--accent)">40% du coût net d'exécution</strong> du projet (Matériaux + Main d'œuvre) en apport personnel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANS DE FINANCEMENT ============ -->
+<section class="financing-section" id="financement">
+  <div class="container">
+    <div style="text-align:center" class="fade-up">
+      <span class="section-tag">Plans de Financement</span>
+      <h2 class="section-title">Le Plan Hofal Adapté à Votre Projet</h2>
+      <p class="section-subtitle" style="margin:0 auto 48px">Choisissez le plan qui correspond à votre budget. Nos équipes vous accompagnent dans toutes les démarches.</p>
+    </div>
+    <div class="plans-grid">
+      <article class="plan-card fade-up">
+        <div class="plan-name">Hofal Éco</div>
+        <p style="font-size:13px;color:var(--gray);margin-bottom:12px">Idéal pour un premier logement</p>
+        <div class="plan-price">20 000 000 <span>FCFA</span></div>
+        <div style="background:var(--gray-light);border-radius:8px;padding:16px;margin:16px 0;font-size:13px;color:var(--gray);text-align:left">
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Financement AI Bénin (60%)</span><strong style="color:var(--primary)">12 000 000 FCFA</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Votre apport (40%)</span><strong style="color:var(--primary)">8 000 000 FCFA</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Taux d'intérêt</span><strong style="color:var(--primary)">12% / an</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span>Durée max</span><strong style="color:var(--primary)">60 mois</strong></div>
+        </div>
+        <a href="#devis" class="btn btn-outline" style="width:100%;justify-content:center">Choisir ce plan</a>
+      </article>
+      <article class="plan-card fade-up">
+        <div class="plan-name">Hofal Med</div>
+        <p style="font-size:13px;color:var(--gray);margin-bottom:12px">Pour un logement confortable</p>
+        <div class="plan-price">30 000 000 <span>FCFA</span></div>
+        <div style="background:var(--gray-light);border-radius:8px;padding:16px;margin:16px 0;font-size:13px;color:var(--gray);text-align:left">
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Financement AI Bénin (60%)</span><strong style="color:var(--primary)">18 000 000 FCFA</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Votre apport (40%)</span><strong style="color:var(--primary)">12 000 000 FCFA</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Taux d'intérêt</span><strong style="color:var(--primary)">12% / an</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span>Durée max</span><strong style="color:var(--primary)">84 mois</strong></div>
+        </div>
+        <a href="#devis" class="btn btn-outline" style="width:100%;justify-content:center">Choisir ce plan</a>
+      </article>
+      <article class="plan-card featured fade-up">
+        <div class="plan-badge">Populaire</div>
+        <div class="plan-name">Hofal Sup</div>
+        <p style="font-size:13px;color:var(--gray);margin-bottom:12px">Pour un logement haut de gamme</p>
+        <div class="plan-price">60 000 000 <span>FCFA</span></div>
+        <div style="background:var(--gray-light);border-radius:8px;padding:16px;margin:16px 0;font-size:13px;color:var(--gray);text-align:left">
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Financement AI Bénin (60%)</span><strong style="color:var(--primary)">36 000 000 FCFA</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Votre apport (40%)</span><strong style="color:var(--primary)">24 000 000 FCFA</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Taux d'intérêt</span><strong style="color:var(--primary)">12% / an</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span>Durée max</span><strong style="color:var(--primary)">120 mois</strong></div>
+        </div>
+        <a href="#devis" class="btn btn-primary" style="width:100%;justify-content:center">Choisir ce plan</a>
+      </article>
+      <article class="plan-card fade-up">
+        <div class="plan-name">Hofal Autres</div>
+        <p style="font-size:13px;color:var(--gray);margin-bottom:12px">Projet sur mesure</p>
+        <div class="plan-price">Sur <span>devis</span></div>
+        <div style="background:var(--gray-light);border-radius:8px;padding:16px;margin:16px 0;font-size:13px;color:var(--gray);text-align:left">
+          <div style="padding:8px 0;border-bottom:1px solid var(--border)">Montant à préciser selon votre projet</div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>Taux d'intérêt</span><strong style="color:var(--primary)">12% / an</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span>Durée</span><strong style="color:var(--primary)">60 à 120 mois</strong></div>
+        </div>
+        <a href="contact.html" class="btn btn-outline" style="width:100%;justify-content:center">Nous contacter</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMALITÉS ============ -->
+<section class="formalites-section" id="formalites">
+  <div class="container">
+    <div style="text-align:center" class="fade-up">
+      <span class="section-tag">Étapes du dossier</span>
+      <h2 class="section-title">Formalités Requises pour Votre Dossier</h2>
+      <p class="section-subtitle" style="margin:0 auto">Voici la liste complète des documents et formalités à réunir pour constituer votre dossier de financement HOFAL.</p>
+    </div>
+    <div class="formalites-wrapper">
+      <div class="fade-up">
+        <div class="formalite-item">
+          <div class="formalite-icon"><i class="fas fa-folder-open"></i></div>
+          <div><div class="formalite-num">Formalité 01</div><strong>Ouverture de dossier</strong><span>236 000 FCFA — déductibles du montant total si le contrat est signé.</span></div>
+        </div>
+        <div class="formalite-item">
+          <div class="formalite-icon"><i class="fas fa-file-contract"></i></div>
+          <div><div class="formalite-num">Formalité 02</div><strong>Titre de propriété de la parcelle</strong><span>Disposer du titre foncier (TF) ou du titre de propriété légalement reconnu de la parcelle devant accueillir le projet.</span></div>
+        </div>
+        <div class="formalite-item">
+          <div class="formalite-icon"><i class="fas fa-stamp"></i></div>
+          <div><div class="formalite-num">Formalité 03</div><strong>Formalités administratives</strong><span>Être prêt à remplir toutes les formalités administratives, notamment l'obtention du permis de construire si nécessaire.</span></div>
+        </div>
+        <div class="formalite-item">
+          <div class="formalite-icon"><i class="fas fa-landmark"></i></div>
+          <div><div class="formalite-num">Formalité 04</div><strong>Garantie hypothécaire</strong><span>Disposer des frais de formalisation de la garantie hypothécaire auprès des autorités compétentes.</span></div>
+        </div>
+        <div class="formalite-item">
+          <div class="formalite-icon"><i class="fas fa-shield-alt"></i></div>
+          <div><div class="formalite-num">Formalité 05</div><strong>Police d'assurance décès & invalidité</strong><span>Souscrire une police d'assurance décès et invalidité toutes causes auprès d'un assureur agréé.</span></div>
+        </div>
+        <div class="formalite-item">
+          <div class="formalite-icon"><i class="fas fa-university"></i></div>
+          <div><div class="formalite-num">Formalité 06</div><strong>Domiciliation bancaire & cession de salaire</strong><span>Si vous êtes salarié : domiciliation bancaire obligatoire et cession de salaire auprès de votre employeur.</span></div>
+        </div>
+      </div>
+      <div class="fade-up">
+        <div class="nb-box" style="margin-bottom:32px">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px"><i class="fas fa-info-circle" style="color:var(--accent);font-size:20px"></i><strong style="font-size:15px">Note importante</strong></div>
+          <p>Nos financements représentent <strong>60% du coût global net d'exécution</strong> de votre projet (matériaux et main d'œuvre). Vous devez donc disposer des <strong>40% restants</strong> en apport personnel. <strong>Toutes les conditions sont exigées</strong> sans exception.</p>
+        </div>
+        <h3 style="font-size:18px;margin-bottom:24px;color:var(--primary)"><i class="fas fa-route" style="color:var(--accent);margin-right:10px"></i>Nos Prestations BTP</h3>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:44px;height:44px;min-width:44px;background:rgba(26,60,110,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px">🏗️</div><div><strong>Construction de bâtiments</strong><br><span style="font-size:13px;color:var(--gray)">Logements F2 à F5, villas, duplex, immeubles</span></div></div>
+          <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:44px;height:44px;min-width:44px;background:rgba(26,60,110,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px">🛣️</div><div><strong>Travaux publics</strong><br><span style="font-size:13px;color:var(--gray)">Voiries, réseaux divers, aménagements urbains</span></div></div>
+          <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:44px;height:44px;min-width:44px;background:rgba(26,60,110,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px">🏡</div><div><strong>Aménagement intérieur & extérieur</strong><br><span style="font-size:13px;color:var(--gray)">Finitions, carrelage, peinture, espaces verts</span></div></div>
+          <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:44px;height:44px;min-width:44px;background:rgba(26,60,110,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px">📐</div><div><strong>Conception & plans architecturaux</strong><br><span style="font-size:13px;color:var(--gray)">Plans sur mesure adaptés à votre terrain et budget</span></div></div>
+        </div>
+        <div style="margin-top:32px;display:flex;gap:12px;flex-wrap:wrap">
+          <a href="realisations.html" class="btn btn-outline"><i class="fas fa-images"></i> Voir nos réalisations</a>
+          <a href="tel:+22901202273" class="btn btn-dark"><i class="fas fa-phone"></i> +229 01 20 22 73 44</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALCULATEUR ============ -->
+<section class="calculator-section" id="calculateur">
+  <div class="container">
+    <div class="calculator-wrapper">
+      <div class="calculator-intro fade-up">
+        <span class="section-tag" style="color:rgba(232,160,32,0.9)">Outil gratuit</span>
+        <h2 class="section-title">Calculez Votre Mensualité de Remboursement</h2>
+        <p class="section-subtitle">Estimez en quelques secondes le montant de vos mensualités selon le coût de votre projet, le plan choisi et votre apport personnel.</p>
+        <div style="display:flex;flex-direction:column;gap:16px;margin-top:32px">
+          <div style="display:flex;gap:12px;align-items:center;color:rgba(255,255,255,0.8)"><i class="fas fa-check-circle" style="color:var(--accent)"></i><span>Simulation instantanée et gratuite</span></div>
+          <div style="display:flex;gap:12px;align-items:center;color:rgba(255,255,255,0.8)"><i class="fas fa-check-circle" style="color:var(--accent)"></i><span>Basé sur nos conditions réelles (12% / an)</span></div>
+          <div style="display:flex;gap:12px;align-items:center;color:rgba(255,255,255,0.8)"><i class="fas fa-check-circle" style="color:var(--accent)"></i><span>Nos conseillers valident votre dossier</span></div>
+        </div>
+      </div>
+      <div class="calc-form fade-up">
+        <h3><i class="fas fa-calculator" style="color:var(--accent);margin-right:8px"></i>Simulateur d'Amortissement HOFAL</h3>
+        <form id="calcForm">
+          <div class="form-group"><label for="calcMontant">Coût global du projet (FCFA)</label><input type="number" id="calcMontant" placeholder="Ex: 30000000" min="0" step="100000" /></div>
+          <div class="form-row">
+            <div class="form-group"><label for="calcTaux">Taux d'intérêt (%/an)</label><select id="calcTaux"><option value="12" selected>12% (standard)</option></select></div>
+            <div class="form-group"><label for="calcDuree">Durée (mois)</label><select id="calcDuree"><option value="60">60 mois (5 ans)</option><option value="84">84 mois (7 ans)</option><option value="96">96 mois (8 ans)</option><option value="120" selected>120 mois (10 ans)</option></select></div>
+          </div>
+          <div class="form-group"><label for="calcApport">Apport personnel (FCFA)</label><input type="number" id="calcApport" placeholder="0" min="0" step="100000" /></div>
+        </form>
+        <div class="calc-result" id="calcResult">
+          <div class="calc-result-item"><span>Financement AI Bénin (60%)</span><span class="value" id="resFinancement">—</span></div>
+          <div class="calc-result-item"><span>Capital emprunté</span><span class="value" id="resCapital">—</span></div>
+          <div class="calc-result-item"><span>Total intérêts</span><span class="value" id="resInterets">—</span></div>
+          <div class="calc-result-item"><span>Total remboursé</span><span class="value" id="resTotal">—</span></div>
+          <div class="calc-result-item total"><span><strong>Mensualité estimée</strong></span><span class="value" id="resMensualite">—</span></div>
+        </div>
+        <p style="font-size:12px;color:var(--gray);margin-top:12px">* Simulation indicative. Les conditions définitives sont fixées après étude de dossier.</p>
+        <a href="#devis" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:20px"><i class="fas fa-file-invoice"></i> Soumettre mon dossier BTP</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMULAIRE DOSSIER BTP ============ -->
+<section class="devis-section" id="devis">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px" class="fade-up">
+      <span class="section-tag">Gratuit & Sans Engagement</span>
+      <h2 class="section-title">Déposez Votre Dossier BTP</h2>
+      <p class="section-subtitle" style="margin:0 auto">Remplissez le formulaire et joignez vos documents. Notre équipe vous recontacte sous 24h.</p>
+    </div>
+    <div class="devis-wrapper">
+      <div class="devis-info fade-up">
+        <h3>Pourquoi nous choisir ?</h3>
+        <p style="color:rgba(255,255,255,0.7);font-size:14px;line-height:1.8;margin-bottom:20px">Nous vous accompagnons de A à Z dans votre projet de construction au Bénin, de la conception à la remise des clés.</p>
+        <div class="devis-contact-items">
+          <div class="devis-contact-item"><div class="devis-contact-icon"><i class="fas fa-map-marker-alt"></i></div><div><strong>Siège social</strong><span>Lot U-2997, Womey-Centre, Abomey-Calavi</span></div></div>
+          <div class="devis-contact-item"><div class="devis-contact-icon"><i class="fas fa-phone"></i></div><div><strong>Téléphone</strong><span>+229 01 20 22 73 44<br>+229 01 94 60 65 65</span></div></div>
+          <div class="devis-contact-item"><div class="devis-contact-icon"><i class="fas fa-envelope"></i></div><div><strong>Email</strong><span>aibenin.sa@aibenin.bj</span></div></div>
+          <div class="devis-contact-item"><div class="devis-contact-icon"><i class="fas fa-clock"></i></div><div><strong>Délai de réponse</strong><span>Sous 24 heures ouvrables</span></div></div>
+        </div>
+        <div style="margin-top:28px;padding:16px;background:rgba(232,160,32,0.12);border-radius:10px;border:1px solid rgba(232,160,32,0.3)">
+          <p style="font-size:13px;color:rgba(255,255,255,0.8);line-height:1.7"><i class="fas fa-info-circle" style="color:var(--accent);margin-right:8px"></i>Formats acceptés : <strong style="color:var(--accent)">PDF, JPG, PNG</strong> — max 5 Mo par fichier.</p>
+        </div>
+      </div>
+
+      <div class="devis-form-box fade-up">
+        <form data-form="devis-btp" enctype="multipart/form-data">
+
+          <div class="upload-section-title"><i class="fas fa-user"></i> Informations Personnelles</div>
+          <div class="form-row">
+            <div class="form-group"><label>Prénom & Nom *</label><input type="text" placeholder="Jean Koffi" required /></div>
+            <div class="form-group"><label>Nationalité *</label><input type="text" placeholder="Béninoise" value="Béninoise" required /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Téléphone *</label><input type="tel" placeholder="+229 01 XX XX XX XX" required /></div>
+            <div class="form-group"><label>Email</label><input type="email" placeholder="jean.koffi@email.com" /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Situation professionnelle *</label>
+              <select required>
+                <option value="">Sélectionner</option>
+                <option>Salarié du secteur privé</option>
+                <option>Fonctionnaire / Agent de l'État</option>
+                <option>Entrepreneur / Indépendant</option>
+                <option>Commerçant</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Revenu mensuel estimé (FCFA)</label><input type="number" placeholder="Ex: 250000" min="0" step="5000" /></div>
+          </div>
+
+          <div class="upload-section-title"><i class="fas fa-home"></i> Votre Projet Immobilier</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Type de projet *</label>
+              <select required>
+                <option value="">Sélectionner</option>
+                <option>Logement individuel (F2/F3)</option>
+                <option>Logement individuel (F4/F5)</option>
+                <option>Villa / Duplex</option>
+                <option>Immeuble R+1 / R+2</option>
+                <option>Travaux publics</option>
+                <option>Aménagement</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Plan de financement souhaité *</label>
+              <select required>
+                <option value="">Sélectionner</option>
+                <option>Hofal Éco — 20 000 000 FCFA</option>
+                <option>Hofal Med — 30 000 000 FCFA</option>
+                <option>Hofal Sup — 60 000 000 FCFA</option>
+                <option>Hofal Autres — Montant à préciser</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Localisation du terrain *</label><input type="text" placeholder="Ville, quartier (ex: Cotonou, Akpakpa)" required /></div>
+            <div class="form-group"><label>Superficie approximative (m²)</label><input type="number" placeholder="Ex: 150" min="0" /></div>
+          </div>
+          <div class="form-group"><label>Description de votre projet</label><textarea rows="3" placeholder="Décrivez votre projet : nombre de pièces, style souhaité, contraintes particulières..."></textarea></div>
+
+          <div class="upload-section-title"><i class="fas fa-paperclip"></i> Pièces Justificatives à Joindre</div>
+
+          <div class="upload-group">
+            <label>Pièce d'identité (CNI ou Passeport) <span class="badge-req">Obligatoire</span></label>
+            <div class="upload-box" id="box-cni">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" onchange="showFileName(this,'box-cni')" />
+              <div class="upload-box-icon"><i class="fas fa-id-card"></i></div>
+              <p>Cliquez ou glissez votre fichier ici</p>
+              <small>PDF, JPG ou PNG — max 5 Mo</small>
+              <div class="file-name" id="fname-cni"></div>
+            </div>
+          </div>
+
+          <div class="upload-group">
+            <label>Justificatif de revenu (bulletin de salaire ou attestation) <span class="badge-req">Obligatoire</span></label>
+            <div class="upload-box" id="box-revenu">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" onchange="showFileName(this,'box-revenu')" />
+              <div class="upload-box-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+              <p>Cliquez ou glissez votre fichier ici</p>
+              <small>PDF, JPG ou PNG — max 5 Mo</small>
+              <div class="file-name" id="fname-revenu"></div>
+            </div>
+          </div>
+
+          <div class="upload-group">
+            <label>Titre de propriété de la parcelle <span class="badge-req">Obligatoire</span></label>
+            <div class="upload-box" id="box-titre">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" onchange="showFileName(this,'box-titre')" />
+              <div class="upload-box-icon"><i class="fas fa-file-contract"></i></div>
+              <p>Cliquez ou glissez votre fichier ici</p>
+              <small>PDF, JPG ou PNG — max 5 Mo</small>
+              <div class="file-name" id="fname-titre"></div>
+            </div>
+          </div>
+
+          <div class="upload-group">
+            <label>Permis de construire <span class="badge-opt">Si disponible</span></label>
+            <div class="upload-box" id="box-permis">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" onchange="showFileName(this,'box-permis')" />
+              <div class="upload-box-icon"><i class="fas fa-stamp"></i></div>
+              <p>Cliquez ou glissez votre fichier ici</p>
+              <small>PDF, JPG ou PNG — max 5 Mo</small>
+              <div class="file-name" id="fname-permis"></div>
+            </div>
+          </div>
+
+          <div class="upload-group">
+            <label>Attestation de domiciliation bancaire / Relevé de compte <span class="badge-opt">Si salarié</span></label>
+            <div class="upload-box" id="box-banque">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" onchange="showFileName(this,'box-banque')" />
+              <div class="upload-box-icon"><i class="fas fa-university"></i></div>
+              <p>Cliquez ou glissez votre fichier ici</p>
+              <small>PDF, JPG ou PNG — max 5 Mo</small>
+              <div class="file-name" id="fname-banque"></div>
+            </div>
+          </div>
+
+          <div class="upload-group">
+            <label>Police d'assurance décès / invalidité <span class="badge-opt">Si disponible</span></label>
+            <div class="upload-box" id="box-assurance">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" onchange="showFileName(this,'box-assurance')" />
+              <div class="upload-box-icon"><i class="fas fa-shield-alt"></i></div>
+              <p>Cliquez ou glissez votre fichier ici</p>
+              <small>PDF, JPG ou PNG — max 5 Mo</small>
+              <div class="file-name" id="fname-assurance"></div>
+            </div>
+          </div>
+
+          <div class="upload-group">
+            <label>Documents complémentaires <span class="badge-opt">Optionnel</span></label>
+            <div class="upload-box" id="box-autre">
+              <input type="file" accept=".pdf,.jpg,.jpeg,.png" multiple onchange="showFileName(this,'box-autre')" />
+              <div class="upload-box-icon"><i class="fas fa-paperclip"></i></div>
+              <p>Cliquez ou glissez vos fichiers ici (plusieurs possibles)</p>
+              <small>PDF, JPG ou PNG — max 5 Mo par fichier</small>
+              <div class="file-name" id="fname-autre"></div>
+            </div>
+          </div>
+
+          <div style="margin-top:8px;padding:14px 18px;background:var(--gray-light);border-radius:8px;font-size:13px;color:var(--gray)">
+            <i class="fas fa-lock" style="color:var(--primary);margin-right:8px"></i>Vos informations et documents sont transmis de manière sécurisée et utilisés uniquement dans le cadre de l'étude de votre dossier.
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:24px;padding:16px">
+            <i class="fas fa-paper-plane"></i> Soumettre mon dossier de financement
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="components.js"></script>
+<script src="main.js"></script>
+<script>
+  AIBeninComponents.init('services');
+  function showFileName(input, boxId) {
+    const box = document.getElementById(boxId);
+    const nameEl = box.querySelector('.file-name');
+    if (input.files && input.files.length > 0) {
+      nameEl.textContent = '✓ ' + Array.from(input.files).map(f => f.name).join(', ');
+      nameEl.style.display = 'block';
+      box.style.borderColor = 'var(--primary)';
+      box.style.background = 'rgba(26,60,110,0.05)';
+    }
+  }
+  document.querySelectorAll('.upload-box').forEach(box => {
+    box.addEventListener('dragover', e => { e.preventDefault(); box.classList.add('dragover'); });
+    box.addEventListener('dragleave', () => box.classList.remove('dragover'));
+    box.addEventListener('drop', e => { e.preventDefault(); box.classList.remove('dragover'); });
+  });
+</script>
+</body>
+</html>

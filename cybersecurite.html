@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersécurité eScan au Bénin — Solutions Antivirus & Endpoint Protection | AI Bénin</title>
+  <meta name="description" content="AI Bénin, partenaire agréé eScan certifié ISO 27001 au Bénin. Protection endpoints, solutions cloud, EDR, gestion de mobilité, protection email et gestion des vulnérabilités pour entreprises et institutions." />
+  <link rel="canonical" href="https://www.aibenin.bj/cybersecurite.html" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    /* ---- CATÉGORIES ---- */
+    .cat-section { padding: 60px 0 0; }
+    .cat-header {
+      display:flex; align-items:center; gap:16px;
+      padding:20px 28px; border-radius:12px;
+      margin-bottom:28px;
+    }
+    .cat-header-icon {
+      width:52px; height:52px; border-radius:12px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:24px; flex-shrink:0;
+    }
+    .cat-header h2 { font-size:22px; margin:0; }
+    .cat-header p  { font-size:13px; margin:4px 0 0; opacity:0.8; }
+
+    /* BG couleurs par catégorie */
+    .cat-endpoint  { background:rgba(26,60,110,0.07);  }
+    .cat-endpoint .cat-header-icon  { background:rgba(26,60,110,0.12); color:var(--primary); }
+    .cat-endpoint .cat-header h2    { color:var(--primary); }
+    .cat-endpoint .cat-header p     { color:var(--gray); }
+
+    .cat-data      { background:rgba(232,160,32,0.07); }
+    .cat-data .cat-header-icon      { background:rgba(232,160,32,0.18); color:var(--accent-dark); }
+    .cat-data .cat-header h2        { color:var(--accent-dark); }
+    .cat-data .cat-header p         { color:var(--gray); }
+
+    .cat-cloud     { background:rgba(14,165,233,0.07); }
+    .cat-cloud .cat-header-icon     { background:rgba(14,165,233,0.15); color:#0284c7; }
+    .cat-cloud .cat-header h2       { color:#0284c7; }
+    .cat-cloud .cat-header p        { color:var(--gray); }
+
+    .cat-mobile    { background:rgba(16,185,129,0.07); }
+    .cat-mobile .cat-header-icon    { background:rgba(16,185,129,0.15); color:#059669; }
+    .cat-mobile .cat-header h2      { color:#059669; }
+    .cat-mobile .cat-header p       { color:var(--gray); }
+
+    .cat-mail      { background:rgba(139,92,246,0.07); }
+    .cat-mail .cat-header-icon      { background:rgba(139,92,246,0.15); color:#7c3aed; }
+    .cat-mail .cat-header h2        { color:#7c3aed; }
+    .cat-mail .cat-header p         { color:var(--gray); }
+
+    .cat-nemasis   { background:rgba(239,68,68,0.07);  }
+    .cat-nemasis .cat-header-icon   { background:rgba(239,68,68,0.15); color:#dc2626; }
+    .cat-nemasis .cat-header h2     { color:#dc2626; }
+    .cat-nemasis .cat-header p      { color:var(--gray); }
+
+    /* ---- PRODUCT CARD ---- */
+    .product-card {
+      background:var(--white); border:1px solid var(--border);
+      border-radius:12px; padding:28px; transition:var(--transition);
+      display:flex; flex-direction:column; gap:0;
+    }
+    .product-card:hover { box-shadow:var(--shadow-md); border-color:var(--primary); transform:translateY(-3px); }
+    .product-card-header { display:flex; align-items:flex-start; gap:14px; margin-bottom:14px; }
+    .product-icon { width:48px; height:48px; min-width:48px; background:rgba(26,60,110,0.08); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:22px; color:var(--primary); }
+    .product-card h4 { font-size:15px; color:var(--dark); line-height:1.3; margin:0; }
+    .product-card .product-desc { font-size:13px; color:var(--gray); line-height:1.7; margin-bottom:14px; flex:1; }
+    .product-features { display:flex; flex-direction:column; gap:7px; margin-bottom:18px; }
+    .product-features li { display:flex; align-items:flex-start; gap:8px; font-size:13px; color:var(--gray); }
+    .product-features li::before { content:'✓'; color:var(--accent); font-weight:700; flex-shrink:0; }
+    .btn-devis-produit {
+      display:flex; align-items:center; justify-content:center; gap:8px;
+      padding:10px 16px; font-size:13px; font-weight:700;
+      border-radius:6px; border:2px solid var(--primary);
+      color:var(--primary); background:transparent;
+      text-decoration:none; transition:var(--transition); margin-top:auto;
+      text-transform:uppercase; letter-spacing:0.5px;
+    }
+    .btn-devis-produit:hover { background:var(--primary); color:var(--white); }
+
+    /* Nav catégories sticky */
+    .cat-nav {
+      background:var(--white); border-bottom:2px solid var(--border);
+      position:sticky; top:110px; z-index:99;
+      padding:0;
+    }
+    .cat-nav-inner {
+      display:flex; gap:0; overflow-x:auto;
+    }
+    .cat-nav-item {
+      display:flex; align-items:center; gap:8px;
+      padding:14px 20px; font-size:13px; font-weight:600;
+      color:var(--gray); white-space:nowrap; cursor:pointer;
+      border-bottom:3px solid transparent; transition:var(--transition);
+      text-decoration:none;
+    }
+    .cat-nav-item:hover, .cat-nav-item.active { color:var(--primary); border-bottom-color:var(--accent); }
+    .cat-nav-item i { font-size:14px; }
+
+    @media(max-width:768px){
+      .cat-nav { top:72px; }
+      .cat-nav-item { padding:12px 14px; font-size:12px; }
+    }
+  </style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background:linear-gradient(135deg,#071525,#0f2744,#1a3c6e)">
+  <div class="hero-pattern"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <nav class="breadcrumb">
+        <a href="index.html">Accueil</a><span>›</span>
+        <span>Nos Services</span><span>›</span>
+        <span>Cybersécurité eScan</span>
+      </nav>
+      <h1>Cybersécurité eScan</h1>
+      <p>Partenaire agréé eScan — certifié ISO 9001, ISO 14001 & ISO 27001. Protégez vos données, endpoints et infrastructures avec la gamme complète eScan au Bénin.</p>
+      <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap">
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)">
+          <i class="fas fa-certificate" style="color:var(--accent)"></i> Partenaire Agréé eScan
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)">
+          <i class="fas fa-shield-alt" style="color:var(--accent)"></i> Certifié ISO 27001
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)">
+          <i class="fas fa-award" style="color:var(--accent)"></i> Fondé en 1993 · Mumbai
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO ============ -->
+<section style="padding:var(--section-py) 0;background:var(--white)">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center">
+      <div class="fade-up">
+        <span class="section-tag">Notre expertise</span>
+        <h2 class="section-title">Sécurisez Votre Entreprise avec les Solutions eScan</h2>
+        <p style="color:var(--gray);line-height:1.8;margin-bottom:16px">MicroWorld, éditeur d'eScan, développe depuis 1993 des solutions de cybersécurité qui protègent contre les cybermenaces actuelles et futures. IA et Machine Learning sont au cœur de chaque produit.</p>
+        <p style="color:var(--gray);line-height:1.8;margin-bottom:28px">En tant que partenaire agréé eScan certifié ISO 27001, AI Bénin vous garantit des solutions fiables, éprouvées et un support local réactif, adapté au contexte africain.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;gap:12px;align-items:center"><i class="fas fa-check-circle" style="color:var(--accent);font-size:18px"></i><span>Protection en temps réel contre malwares, ransomwares, zero-day</span></div>
+          <div style="display:flex;gap:12px;align-items:center"><i class="fas fa-check-circle" style="color:var(--accent);font-size:18px"></i><span>Gestion centralisée de toute votre infrastructure IT</span></div>
+          <div style="display:flex;gap:12px;align-items:center"><i class="fas fa-check-circle" style="color:var(--accent);font-size:18px"></i><span>Support technique local et formation de vos équipes</span></div>
+          <div style="display:flex;gap:12px;align-items:center"><i class="fas fa-check-circle" style="color:var(--accent);font-size:18px"></i><span>Conformité réglementaire et audit de sécurité (GRC)</span></div>
+          <div style="display:flex;gap:12px;align-items:center"><i class="fas fa-check-circle" style="color:var(--accent);font-size:18px"></i><span>Clients : gouvernements, banques, télécoms, santé, éducation</span></div>
+        </div>
+        <div style="margin-top:32px">
+          <a href="devis.html?service=cyber" class="btn btn-primary"><i class="fas fa-shield-alt"></i> Demander un conseil gratuit</a>
+        </div>
+      </div>
+      <div class="fade-up" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <a href="#endpoint" style="text-decoration:none"><div style="background:rgba(26,60,110,0.07);border-radius:12px;padding:24px;text-align:center;transition:var(--transition)" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''"><div style="font-size:32px;margin-bottom:8px">🛡️</div><div style="font-weight:700;color:var(--primary);font-size:14px">Protection Endpoint</div><div style="font-size:12px;color:var(--gray);margin-top:4px">7 produits</div></div></a>
+        <a href="#data" style="text-decoration:none"><div style="background:rgba(232,160,32,0.07);border-radius:12px;padding:24px;text-align:center;transition:var(--transition)" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''"><div style="font-size:32px;margin-bottom:8px">🔒</div><div style="font-weight:700;color:var(--accent-dark);font-size:14px">Sécurité des Données</div><div style="font-size:12px;color:var(--gray);margin-top:4px">2 produits</div></div></a>
+        <a href="#cloud" style="text-decoration:none"><div style="background:rgba(14,165,233,0.07);border-radius:12px;padding:24px;text-align:center;transition:var(--transition)" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''"><div style="font-size:32px;margin-bottom:8px">☁️</div><div style="font-weight:700;color:#0284c7;font-size:14px">Solutions Cloud</div><div style="font-size:12px;color:var(--gray);margin-top:4px">5 produits</div></div></a>
+        <a href="#mail" style="text-decoration:none"><div style="background:rgba(139,92,246,0.07);border-radius:12px;padding:24px;text-align:center;transition:var(--transition)" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''"><div style="font-size:32px;margin-bottom:8px">📧</div><div style="font-weight:700;color:#7c3aed;font-size:14px">MailScan</div><div style="font-size:12px;color:var(--gray);margin-top:4px">5 produits</div></div></a>
+        <a href="#mobile" style="text-decoration:none"><div style="background:rgba(16,185,129,0.07);border-radius:12px;padding:24px;text-align:center;transition:var(--transition)" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''"><div style="font-size:32px;margin-bottom:8px">📱</div><div style="font-weight:700;color:#059669;font-size:14px">Mobilité (EMM)</div><div style="font-size:12px;color:var(--gray);margin-top:4px">1 produit</div></div></a>
+        <a href="#nemasis" style="text-decoration:none"><div style="background:rgba(239,68,68,0.07);border-radius:12px;padding:24px;text-align:center;transition:var(--transition)" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''"><div style="font-size:32px;margin-bottom:8px">🔍</div><div style="font-weight:700;color:#dc2626;font-size:14px">Nemasis (Vulnérabilités)</div><div style="font-size:12px;color:var(--gray);margin-top:4px">3 produits</div></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NAV CATÉGORIES -->
+<nav class="cat-nav">
+  <div class="container">
+    <div class="cat-nav-inner">
+      <a href="#endpoint" class="cat-nav-item"><i class="fas fa-laptop"></i> Endpoint</a>
+      <a href="#data"     class="cat-nav-item"><i class="fas fa-lock"></i> Données</a>
+      <a href="#cloud"    class="cat-nav-item"><i class="fas fa-cloud"></i> Cloud</a>
+      <a href="#mobile"   class="cat-nav-item"><i class="fas fa-mobile-alt"></i> Mobilité</a>
+      <a href="#mail"     class="cat-nav-item"><i class="fas fa-envelope"></i> MailScan</a>
+      <a href="#nemasis"  class="cat-nav-item"><i class="fas fa-bug"></i> Nemasis</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ GAMME ESCAN ============ -->
+<section style="padding:var(--section-py) 0;background:var(--gray-light)">
+  <div class="container">
+
+    <!-- ===== 1. PROTECTION DES ENDPOINTS ===== -->
+    <div class="cat-section" id="endpoint">
+      <div class="cat-header cat-endpoint fade-up">
+        <div class="cat-header-icon"><i class="fas fa-laptop-code"></i></div>
+        <div>
+          <h2>Protection des Endpoints</h2>
+          <p>Solutions d'entreprise pour Windows — protégez postes de travail, serveurs et réseaux hybrides contre toutes les cybermenaces.</p>
+        </div>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-shield-virus"></i></div>
+            <h4>eScan Internet Security Suite for Business</h4>
+          </div>
+          <p class="product-desc">Suite de sécurité complète pour les entreprises Windows. Protège contre virus, spyware, spam et intrusions réseau avec une console de gestion centralisée.</p>
+          <ul class="product-features">
+            <li>Antivirus & Anti-Spyware avancé en temps réel</li>
+            <li>Pare-feu et contrôle des applications</li>
+            <li>Protection Web & Email intégrée</li>
+            <li>Console d'administration centralisée</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-isb" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-shield-halved"></i></div>
+            <h4>eScan Total Security Suite for Business</h4>
+          </div>
+          <p class="product-desc">Suite tout-en-un offrant une protection maximale pour les entreprises : endpoint, réseau, data et messagerie dans une seule solution intégrée.</p>
+          <ul class="product-features">
+            <li>Protection complète multi-couches</li>
+            <li>Anti-ransomware & protection zero-day</li>
+            <li>Contrôle des périphériques USB</li>
+            <li>Rapports détaillés et alertes</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-total" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-star-shield"></i></div>
+            <h4>eScan Elite for Business</h4>
+          </div>
+          <p class="product-desc">La solution haut de gamme d'eScan pour les entreprises exigeant un niveau de protection maximum avec toutes les fonctionnalités avancées.</p>
+          <ul class="product-features">
+            <li>Toutes fonctionnalités eScan incluses</li>
+            <li>Protection IA & Machine Learning</li>
+            <li>Chiffrement des données sensibles</li>
+            <li>Support prioritaire dédié</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-elite" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-network-wired"></i></div>
+            <h4>eScan Enterprise Edition (Réseaux Hybrides)</h4>
+          </div>
+          <p class="product-desc">Conçu pour les entreprises gérant des environnements hybrides (on-premise + cloud). Gestion unifiée de tous les endpoints depuis une console unique.</p>
+          <ul class="product-features">
+            <li>Prise en charge des réseaux hybrides</li>
+            <li>Déploiement à distance simplifié</li>
+            <li>Gestion multi-site centralisée</li>
+            <li>Compatible environnements mixtes</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-edition" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-mobile-screen-button"></i></div>
+            <h4>eScan Corporate 360 (MDM + Hybride)</h4>
+          </div>
+          <p class="product-desc">Solution 360° combinant protection endpoint, gestion des appareils mobiles (MDM) et prise en charge des réseaux hybrides dans une seule plateforme.</p>
+          <ul class="product-features">
+            <li>MDM intégré pour appareils mobiles</li>
+            <li>Gestion hybride (on-premise + cloud)</li>
+            <li>Politiques de sécurité unifiées</li>
+            <li>Tableau de bord 360° en temps réel</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-corp360" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-lock"></i></div>
+            <h4>eScan Ultra Security for Enterprise</h4>
+          </div>
+          <p class="product-desc">Suite de sécurité ultra-complète pour grandes entreprises. Combine protection avancée, chiffrement, contrôle des accès et prévention des fuites.</p>
+          <ul class="product-features">
+            <li>Protection maximale tous vecteurs d'attaque</li>
+            <li>Chiffrement des données sensibles</li>
+            <li>Contrôle des périphériques et ports</li>
+            <li>Anti-ransomware comportemental</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-ultra" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-radar"></i></div>
+            <h4>eScan Enterprise EDR</h4>
+          </div>
+          <p class="product-desc">Détection et réponse aux incidents sur les endpoints (EDR). Analyse comportementale en temps réel pour identifier et neutraliser les menaces avancées.</p>
+          <ul class="product-features">
+            <li>Détection comportementale des menaces avancées</li>
+            <li>Forensique et investigation post-incident</li>
+            <li>Réponse automatisée aux incidents</li>
+            <li>Compatible tous déploiements (on-prem, cloud, hybride)</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-edr" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ===== 2. SÉCURITÉ DES DONNÉES ===== -->
+    <div class="cat-section" id="data" style="padding-top:72px">
+      <div class="cat-header cat-data fade-up">
+        <div class="cat-header-icon"><i class="fas fa-lock"></i></div>
+        <div>
+          <h2>Sécurité des Données</h2>
+          <p>Prévenez les fuites de données sensibles et renforcez l'authentification de vos utilisateurs.</p>
+        </div>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-database"></i></div>
+            <h4>eScan Enterprise DLP — Prévention des Fuites de Données</h4>
+          </div>
+          <p class="product-desc">Contrôlez et sécurisez le flux de vos données sensibles à travers l'ensemble de votre infrastructure. Empêchez toute fuite accidentelle ou malveillante.</p>
+          <ul class="product-features">
+            <li>Classification et monitoring des données sensibles</li>
+            <li>Contrôle des transferts (email, USB, cloud, impression)</li>
+            <li>Rapports de conformité (RGPD, réglementations)</li>
+            <li>Alertes en temps réel sur comportements suspects</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-dlp" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-key"></i></div>
+            <h4>eScan Authentification 2FA / MFA</h4>
+          </div>
+          <p class="product-desc">Renforcez la sécurité des accès à vos systèmes avec l'authentification à deux facteurs (2FA) ou multi-facteurs (MFA). Protégez comptes et applications critiques.</p>
+          <ul class="product-features">
+            <li>Authentification en deux étapes (OTP, SMS, App)</li>
+            <li>Protection des accès VPN, RDP, applications web</li>
+            <li>Intégration transparente aux systèmes existants</li>
+            <li>Logs d'accès et rapports de sécurité</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-2fa" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ===== 3. SOLUTIONS CLOUD ===== -->
+    <div class="cat-section" id="cloud" style="padding-top:72px">
+      <div class="cat-header cat-cloud fade-up">
+        <div class="cat-header-icon"><i class="fas fa-cloud"></i></div>
+        <div>
+          <h2>Sécurité Cloud</h2>
+          <p>Gérez et protégez vos endpoints depuis le cloud, sans infrastructure on-premise. Idéal pour les organisations distribuées.</p>
+        </div>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+            <h4>eScan Enterprise – Cloud</h4>
+          </div>
+          <p class="product-desc">Gérez la sécurité de tous vos endpoints depuis le cloud. Aucune infrastructure on-premise nécessaire. Déployez et monitorez facilement depuis n'importe où.</p>
+          <ul class="product-features">
+            <li>Gestion 100% cloud de tous vos endpoints</li>
+            <li>Mises à jour automatiques en temps réel</li>
+            <li>Tableau de bord centralisé accessible en ligne</li>
+            <li>Idéal pour organisations multi-sites</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-cloud" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-shield-halved"></i></div>
+            <h4>eScan Enterprise DLP – Cloud</h4>
+          </div>
+          <p class="product-desc">La prévention des fuites de données (DLP) en mode cloud. Protégez vos données sensibles sans déploiement on-premise, avec une gestion centralisée.</p>
+          <ul class="product-features">
+            <li>DLP en mode cloud, sans infra locale</li>
+            <li>Classification et contrôle des données</li>
+            <li>Conformité RGPD et normes sectorielles</li>
+            <li>Rapports automatisés sur les incidents</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-dlp-cloud" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-radar"></i></div>
+            <h4>eScan Enterprise EDR – Cloud</h4>
+          </div>
+          <p class="product-desc">La puissance de l'EDR (détection et réponse aux incidents) en mode cloud. Détectez et neutralisez les menaces avancées depuis une console cloud unifiée.</p>
+          <ul class="product-features">
+            <li>Détection comportementale cloud-native</li>
+            <li>Investigation et forensique à distance</li>
+            <li>Réponse automatisée aux incidents</li>
+            <li>Intégration SIEM et SOC</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-edr-cloud" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-lock"></i></div>
+            <h4>eScan Ultra Security – Cloud</h4>
+          </div>
+          <p class="product-desc">La protection ultra-complète d'eScan en mode cloud. Sécurité maximale sans contrainte d'infrastructure, idéale pour les grandes organisations.</p>
+          <ul class="product-features">
+            <li>Toutes fonctionnalités Ultra Security en cloud</li>
+            <li>Déploiement rapide sans serveur local</li>
+            <li>Scalabilité selon la taille de votre organisation</li>
+            <li>Support et mises à jour automatiques</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-ultra-cloud" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-eye"></i></div>
+            <h4>eScan Vision Core XDR – Cloud</h4>
+          </div>
+          <p class="product-desc">Détection et réponse étendues (XDR) — corrèle les données de sécurité de l'ensemble de votre infrastructure pour une vision globale des menaces en temps réel.</p>
+          <ul class="product-features">
+            <li>Corrélation multi-sources (endpoint, réseau, cloud, email)</li>
+            <li>Détection des attaques complexes et APT</li>
+            <li>Réponse orchestrée et automatisée (SOAR)</li>
+            <li>Tableaux de bord XDR pour les équipes SOC</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-xdr" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ===== 4. MOBILITÉ ===== -->
+    <div class="cat-section" id="mobile" style="padding-top:72px">
+      <div class="cat-header cat-mobile fade-up">
+        <div class="cat-header-icon"><i class="fas fa-mobile-alt"></i></div>
+        <div>
+          <h2>Gestion de la Mobilité (EMM)</h2>
+          <p>Sécurisez et gérez les appareils mobiles de votre organisation — Android Enterprise, BYOD et flottes d'entreprise.</p>
+        </div>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-mobile-screen"></i></div>
+            <h4>eScan Enterprise Mobility Management (EMM)</h4>
+          </div>
+          <p class="product-desc">Gérez et sécurisez centralement tous les appareils mobiles de votre organisation (Android Enterprise). Idéal pour les entreprises avec des équipes mobiles ou en BYOD.</p>
+          <ul class="product-features">
+            <li>Gestion centralisée des appareils mobiles Android</li>
+            <li>BYOD sécurisé (Bring Your Own Device)</li>
+            <li>Effacement à distance en cas de perte ou vol</li>
+            <li>Contrôle des applications et politiques d'usage</li>
+            <li>Déploiement et configuration à distance</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=escan-emm" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ===== 5. MAILSCAN ===== -->
+    <div class="cat-section" id="mail" style="padding-top:72px">
+      <div class="cat-header cat-mail fade-up">
+        <div class="cat-header-icon"><i class="fas fa-envelope-shield"></i></div>
+        <div>
+          <h2>Protection des Serveurs de Messagerie — MailScan</h2>
+          <p>MailScan est la solution antivirus la plus avancée pour protéger vos boîtes mail. Bloque spam, phishing et malwares avant qu'ils n'atteignent votre serveur.</p>
+        </div>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-envelope-circle-check"></i></div>
+            <h4>MailScan for SMTP</h4>
+          </div>
+          <p class="product-desc">Passerelle de sécurité pour serveurs SMTP. Agit comme bouclier entre votre serveur de messagerie et Internet pour bloquer tous les contenus malveillants.</p>
+          <ul class="product-features">
+            <li>Anti-spam (NILP, greylisting, RBL, SURBL)</li>
+            <li>Anti-phishing et filtrage des pièces jointes</li>
+            <li>Compatible tous serveurs SMTP</li>
+            <li>Protection flux entrants et sortants</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=mailscan-smtp" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fab fa-microsoft"></i></div>
+            <h4>MailScan for Exchange</h4>
+          </div>
+          <p class="product-desc">Protection native intégrée à Microsoft Exchange. Assure la sécurité des emails en temps réel sans impacter les performances de votre serveur Exchange.</p>
+          <ul class="product-features">
+            <li>Intégration transparente à Microsoft Exchange</li>
+            <li>Quarantaine automatique des emails suspects</li>
+            <li>Filtrage avancé anti-spam et antivirus</li>
+            <li>Rapports et statistiques détaillés</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=mailscan-exchange" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-envelope-open-text"></i></div>
+            <h4>MailScan for Lotus Notes</h4>
+          </div>
+          <p class="product-desc">Protection de messagerie spécialement conçue pour les environnements IBM Lotus Notes / HCL Domino. Sécurisez vos flux email sans changer votre infrastructure.</p>
+          <ul class="product-features">
+            <li>Compatible IBM Lotus Notes / HCL Domino</li>
+            <li>Filtrage antivirus et anti-spam intégré</li>
+            <li>Protection des bases de données Notes</li>
+            <li>Administration simplifiée</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=mailscan-lotus" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fab fa-linux"></i></div>
+            <h4>MailScan for Linux</h4>
+          </div>
+          <p class="product-desc">Solution légère et performante pour sécuriser les serveurs de messagerie Linux (Postfix, Sendmail, Exim). Faible impact sur les ressources système.</p>
+          <ul class="product-features">
+            <li>Compatible Postfix, Sendmail, Exim</li>
+            <li>Faible consommation de ressources</li>
+            <li>Logs et alertes en temps réel</li>
+            <li>Installation et configuration simplifiées</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=mailscan-linux" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-server"></i></div>
+            <h4>MailScan for CommuniGate Pro</h4>
+          </div>
+          <p class="product-desc">Protection email dédiée au serveur de messagerie CommuniGate Pro. Sécurisez vos communications sans interruption de service.</p>
+          <ul class="product-features">
+            <li>Intégration native à CommuniGate Pro</li>
+            <li>Antivirus, anti-spam et anti-phishing</li>
+            <li>Gestion des quarantaines</li>
+            <li>Rapports d'activité complets</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=mailscan-cpro" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ===== 6. NEMASIS ===== -->
+    <div class="cat-section" id="nemasis" style="padding-top:72px;padding-bottom:72px">
+      <div class="cat-header cat-nemasis fade-up">
+        <div class="cat-header-icon"><i class="fas fa-bug"></i></div>
+        <div>
+          <h2>Gestion des Vulnérabilités — Nemasis</h2>
+          <p>Nemasis détecte les failles de votre réseau et de vos applications, et vous guide pour les corriger. Gouvernance, risques et conformité (GRC) pour votre organisation.</p>
+        </div>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-search"></i></div>
+            <h4>Nemasis VMS — Vulnerability Management System</h4>
+          </div>
+          <p class="product-desc">Suite complète de gestion des vulnérabilités réseau. Scanne, détecte et priorise les failles de votre infrastructure avec des recommandations de correction précises.</p>
+          <ul class="product-features">
+            <li>Scan des ressources connectées au réseau</li>
+            <li>Détection et priorisation des vulnérabilités</li>
+            <li>Surveillance continue de l'état de sécurité</li>
+            <li>Alertes et rapports personnalisés</li>
+            <li>Scanner passif de surveillance en continu</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=nemasis-vms" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+            <h4>Nemasis Pro</h4>
+          </div>
+          <p class="product-desc">Évaluations automatisées approfondies pour détecter rapidement les vulnérabilités sur OS, bases de données, firmware et applications. Tableau de bord CVSS intégré.</p>
+          <ul class="product-features">
+            <li>Analyse automatisée multi-systèmes (OS, DB, firmware)</li>
+            <li>Détection des correctifs manquants et mauvaises configurations</li>
+            <li>Tableau de bord CVSS et scénarios de risque</li>
+            <li>Éditeur de configuration d'analyse flexible</li>
+            <li>Mises à jour automatiques de la base de vulnérabilités</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=nemasis-pro" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+        <article class="product-card fade-up">
+          <div class="product-card-header">
+            <div class="product-icon"><i class="fas fa-globe"></i></div>
+            <h4>Nemasis DAST — Dynamic Application Security Testing</h4>
+          </div>
+          <p class="product-desc">Test de sécurité dynamique des applications web. Analyse vos applications en production pour détecter les vulnérabilités avant que les attaquants ne les exploitent.</p>
+          <ul class="product-features">
+            <li>Scan dynamique des applications web (modes passif + actif)</li>
+            <li>Détection des vulnérabilités OWASP Top 10</li>
+            <li>Analyse des APIs et services web</li>
+            <li>Rapport d'écart et panorama des menaces</li>
+            <li>Recommandations de correction priorisées</li>
+          </ul>
+          <a href="devis.html?service=cyber&produit=nemasis-dast" class="btn-devis-produit"><i class="fas fa-file-invoice"></i> Demander ce service</a>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section style="background:linear-gradient(135deg,#0d2444,#1a3c6e);padding:80px 0">
+  <div class="container" style="text-align:center">
+    <div class="fade-up">
+      <span class="section-tag" style="color:var(--accent)">Conseil Gratuit</span>
+      <h2 style="font-size:clamp(26px,4vw,40px);font-weight:900;color:var(--white);margin:12px 0">Vous ne savez pas quel produit choisir ?</h2>
+      <p style="color:rgba(255,255,255,0.7);max-width:520px;margin:0 auto 36px;line-height:1.8">Nos experts en cybersécurité analysent votre infrastructure et vous recommandent la solution eScan la mieux adaptée à votre organisation et à votre budget.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="devis.html?service=cyber" class="btn btn-primary"><i class="fas fa-shield-alt"></i> Demander un conseil gratuit</a>
+        <a href="contact.html" class="btn btn-secondary"><i class="fas fa-phone"></i> Nous appeler</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="components.js"></script>
+<script src="main.js"></script>
+<script>
+  AIBeninComponents.init('services');
+
+  // Highlight nav catégorie au scroll
+  const sections = ['endpoint','data','cloud','mobile','mail','nemasis'];
+  const navItems = document.querySelectorAll('.cat-nav-item');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 180) current = id;
+    });
+    navItems.forEach(item => {
+      item.classList.toggle('active', item.getAttribute('href') === '#' + current);
+    });
+  });
+</script>
+</body>
+</html>
